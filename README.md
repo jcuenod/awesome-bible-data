@@ -18,6 +18,7 @@ Biblical data including translations, tagged original language texts, second tem
   - [Qumran/Rabbinic](#qumranrabbinic)
   - [Early Church](#early-church)
 - [Versification Mappings](#versification-mappings)
+- [Canon Lists](#canon-lists)
 - [Dictionaries](#dictionaries)
   - [Other Language Dictionaries](#other-languages-dictionaries)
 - [Cross References](#cross-references)
@@ -89,6 +90,9 @@ Biblical data including translations, tagged original language texts, second tem
  - [CCEL Reference Mappings](https://github.com/adamb924/references-in-sqlite) - Converted to sqlite. Note, the original mappings are no longer at the CCEL URL.
  - [Copenhagen Alliance Versification Mappings](https://github.com/Copenhagen-Alliance/copenhagen-alliance.github.io/tree/master/specifications/versification)
  - [STEPBible TVTMS](https://github.com/STEPBible/STEPBible-Data) - Translators Versification Traditions with Methodology for Standardisation
+
+### Canon Lists
+ - [Biblical Canon Comparison Dataset](https://github.com/ltvspot/bible-canon-comparison-dataset) - Book counts and a book-by-book inclusion matrix across the Jewish, Protestant, Catholic, Eastern Orthodox, Ethiopian Orthodox Tewahedo, and Syriac Peshitta canons (CSV/JSON, CC BY 4.0).
 
 ### Dictionaries
 

@@ -32,6 +32,7 @@ Biblical data including translations, tagged original language texts, second tem
   - [Bible corpus](https://github.com/christos-c/bible-corpus) - A multilingual parallel corpus created from translations of the Bible.
   - [Gratis Bible](https://github.com/gratis-bible/bible) (OSIS XML)
   - [Open English Bible](https://github.com/openenglishbible/Open-English-Bible) - A CC0 Bible translation.
+  - [Original Bible](https://github.com/yangs777/hansam-bible) (JSONL, TSV) - Draft Korean, English and Spanish translations of Genesis 1–19 and a few other passages, aligned by verse with the WLC and with notes on each choice. AI-assisted, specialist review pending. CC BY 4.0.
   - [Parallel corpora from eBible.org](https://github.com/BibleNLP/ebible-corpus) (Verse per line txt). [source](https://eBible.org). - Made for use with NLP, not ideal for finding book/ch/v divisions.
   - [Unfolding Word Translations](https://git.door43.org/unfoldingWord/) - See esp. their [Literal Translation](https://git.door43.org/unfoldingWord/en_ult/), [Simplified Translation](https://git.door43.org/unfoldingWord/en_ust/). Resources developed for Bible translators.
   - [Zefania Bibles](https://sourceforge.net/projects/zefania-sharp/) - A corpus of 140+ Bibles in 63 languages (and some English/German resources such as concordances). The Bibles are formatted in "Zefania XML". Some include strongs tagging.
